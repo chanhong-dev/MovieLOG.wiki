@@ -1,1 +1,4 @@
-Welcome to the Team_11 wiki!
+## 🔗 라이브
+//write down
+## 🏠 소개
+Movie LOG 서비스는 영화 리뷰를 공유하고 정보를 제공하는 서비스 입니다.
